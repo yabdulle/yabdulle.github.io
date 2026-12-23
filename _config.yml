@@ -1,4 +1,5 @@
 title: Yusuf Abdulle
+description: "PhD researcher in Machine Learning for Health at King’s College London, working on neuroscience, computational biology and ALS/MND."
 url: "https://yabdulle.github.io"
 og_image: "https://yabdulle.github.io/images/yusuf.png"
 twitter_image: "https://yabdulle.github.io/images/yusuf.png"
@@ -17,7 +18,7 @@ sass:
     sass_dir: _sass
 
 nav:
- - name: "Home"
+ - name: "About"
    link: "/"
  - name: "Publications"
    link: "/publications/"
@@ -26,7 +27,7 @@ nav:
  - name: "Projects"
    link: "/projects/"
  - name: "CV"
-   link: "/cv.pdf"
+   link: "/cv/"
 
 social:
  - name: "Email"

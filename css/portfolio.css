@@ -36,3 +36,26 @@ body{background:var(--page);color:var(--ink)}
 
 /* Deployed pages share the preview design, with native URLs. */
 .brand:hover{text-decoration:none}.subpage{margin:0;max-width:920px}.subpage .page-title{font-size:36px;letter-spacing:-1.3px;margin:0 0 24px}.theme-switch{flex:none}.org-logo{width:16px;height:16px}.org-logo-wordmark{width:auto;height:19px}.subpage .band:first-of-type{margin-top:24px}.publication-item .details{overflow-wrap:anywhere}
+
+/* Keep the mobile masthead to one row, with a full-width disclosure menu. */
+.header-actions nav{order:-1}
+.menu-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--mut);cursor:pointer;padding:0;flex:none}
+.menu-toggle:hover{color:var(--ink);background:var(--soft)}
+.menu-toggle:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.menu-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.menu-toggle .close-icon,.menu-open .menu-toggle .menu-icon{display:none}
+.menu-open .menu-toggle .close-icon{display:block}
+@media(max-width:800px){
+  header{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;min-height:72px;padding:13px 22px}
+  header .brand{grid-column:1;grid-row:1;min-width:0;font-size:16px;gap:9px}
+  header .brand .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .header-actions{display:contents}
+  header .theme-switch{grid-column:2;grid-row:1;width:44px;height:44px}
+  .menu-ready .menu-toggle{display:inline-flex;grid-column:3;grid-row:1}
+  header nav{grid-column:1/-1;grid-row:2;display:flex;flex-direction:column;gap:0;order:0;padding-top:8px;border-top:1px solid var(--line);margin-top:5px;font-size:16px}
+  header.menu-ready:not(.menu-open) nav{display:none}
+  header nav a{display:block;padding:10px 0;line-height:1.5;border-bottom:1px solid var(--line)}
+  header nav a:last-child{border-bottom:0}
+  header nav a[aria-current="page"]{color:var(--green);font-weight:700}
+  .brand:hover .name{opacity:1;transform:none}
+}
